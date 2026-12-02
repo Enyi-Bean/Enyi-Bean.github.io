@@ -29,6 +29,7 @@ Before that, I received my **B.Eng. degree** from **Fuzhou University** (**211 P
 Currently I am interested in **robotic manipulation**, **tactile sensing**, **imitation learning**, and **vision-language-action (VLA)** systems, aiming to advance **robot learning** through multi-modal perception and generalizable policy learning. My goal is to develop intelligent embodied agents that can perceive, reason, and act effectively like humans in the future.
 
 # 📢 News
+- *2026.12*: &nbsp;🎉🎉 Our paper *“ST-WAM: Semantic-Temporal World Action Model for Robust Manipulation under Visual Distribution Shifts”* was **accepted to AAAI 2027**!
 - *2026.10*: &nbsp;We release [TacDyn-WAM](https://arxiv.org/abs/2610.00638), with the [paper](https://arxiv.org/abs/2610.00638) available.
 - *2026.02*: &nbsp;🎉🎉 Our paper *“ADM-DP: Adaptive Dynamic Modality Diffusion Policy through Vision-Tactile-Graph Fusion for Multi-Agent Manipulation”* was **accepted to ICRA 2026**!
 - *2025.10*: &nbsp;🎉🎉 My MRes thesis "Multimodal Representation Learning for Multi-Robot Collaborative Manipulation" received **Distinction** at Imperial College London!
@@ -58,7 +59,7 @@ Currently I am interested in **robotic manipulation**, **tactile sensing**, **im
 
 [ST-WAM: Semantic-Temporal World Action Model for Robust Manipulation under Visual Distribution Shifts](https://arxiv.org/abs/2607.28993)
 
-[**Under Review**]
+[**AAAI 2027**]
 </div>
 </div>
 
