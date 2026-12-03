@@ -47,7 +47,7 @@ Currently I am interested in **robotic manipulation**, **tactile sensing**, **im
 
 Mingxin Wang, **Enyi Wang**, Yikun Wang, Haoning Wu, Chuxi Xu, Bowen Jing, Bin Qian, Yingdong Hu, Yan Wang, Houde Liu
 
-[**arXiv Preprint**]
+[**Under Review**]
 </div>
 </div>
 
