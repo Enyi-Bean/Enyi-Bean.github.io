@@ -39,6 +39,20 @@ Currently I am interested in **robotic manipulation**, **tactile sensing**, **im
 
 <div class='paper-box'><div class='paper-box-image' style="box-shadow:none !important; -webkit-box-shadow:none !important; background:transparent;">
 <div style="box-shadow:none !important; -webkit-box-shadow:none !important; background:transparent;">
+<img src='images/MemE-WAM.png' alt="MemE-WAM training and inference architecture" width="100%" style="box-shadow:none !important; -webkit-box-shadow:none !important; border:none;">
+</div></div>
+<div class='paper-box-text' markdown="1">
+
+[MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision](https://arxiv.org/pdf/2612.03426v1)
+
+Mingxin Wang, **Enyi Wang**, Yikun Wang, Haoning Wu, Chuxi Xu, Bowen Jing, Bin Qian, Yingdong Hu, Yan Wang, Houde Liu
+
+[**arXiv Preprint**]
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image' style="box-shadow:none !important; -webkit-box-shadow:none !important; background:transparent;">
+<div style="box-shadow:none !important; -webkit-box-shadow:none !important; background:transparent;">
 <img src='images/TacDyn-WAM.png' alt="TacDyn-WAM model framework" width="100%" style="box-shadow:none !important; -webkit-box-shadow:none !important; border:none;">
 </div></div>
 <div class='paper-box-text' markdown="1">
